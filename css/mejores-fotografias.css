@@ -1,0 +1,47 @@
+.mejores-fotografias{
+    background-color: #D1600E;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    box-sizing: border-box;
+    color: white;
+    border-bottom: white 0.1px solid;
+
+}
+h2{
+    margin: 0;
+}
+.info-mejores-fotografias{
+    /*background-color: orange;*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.cards{
+    margin: 20px;
+    border: white solid 1px;
+}
+.cards>div>h3, .cards>div>p{
+    padding: 0 20px;
+}
+.cards-mejores-fotografias{
+   /*background-color: purple;*/
+    display: flex;
+    width: 100%;
+    height: 400px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.centrado{
+    text-align: center;
+}
+.cards>div>img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+
+}

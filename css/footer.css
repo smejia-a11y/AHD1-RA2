@@ -1,0 +1,29 @@
+.pie-pagina{
+    background-color: #B35226;
+    width: 100%;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    
+}
+.nav{
+    background-color: brown;
+    width: 100%;
+    height: 90px;
+    font-size: 1.5vw; 
+    
+}
+.privacidad{
+    width: 100%;
+    /*background-color: red;*/
+    display: flex;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    padding: 0 10px;      
+}
+.politica{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;     
+}
